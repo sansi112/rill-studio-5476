@@ -1,0 +1,4 @@
+﻿shot,start_frame,end_frame,local_in,local_out,start_tc,end_tc,seconds,project,sequence,preview,contact,action
+SH01,1,240,1,240,00:00:00:00,00:00:09:23,10,01_project/SH01.blend,04_render/SH01/,08_preview/SH01.mp4,08_preview/SH01.jpg,沿鹅颈壶嘴根部上移，整壶亮相。温度表先离开盖座，壶身抬升，把手退出。
+SH02,241,480,1,240,00:00:10:00,00:00:19:23,10,01_project/SH02.blend,04_render/SH02/,08_preview/SH02.mp4,08_preview/SH02.jpg,转到高位看表盘和壶盖，再从侧面看壶嘴、密封圈和底盘分离。
+SH03,481,720,1,240,00:00:20:00,00:00:29:23,10,01_project/SH03.blend,04_render/SH03/,08_preview/SH03.mp4,08_preview/SH03.jpg,底盘归位，密封圈、壶盖和侧件依次回收，最后锁回表头。
